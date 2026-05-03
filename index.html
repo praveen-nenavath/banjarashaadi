@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Banjara Shaadi – Find Your Perfect Life Partner</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<style>
+/* ===========================
+   CSS VARIABLES & RESET
+=========================== */
+:root {
+  --gold: #D4A012;
+  --gold-light: #F5D06A;
+  --gold-pale: #FFF3C4;
+  --maroon: #7B1A2E;
+  --maroon-deep: #4A0E1A;
+  --maroon-light: #A02040;
+  --royal: #1A1A4E;
+  --royal-mid: #2A2A6E;
+  --cream: #FDF6E3;
+  --warm-white: #FFFBF0;
+  --text-dark: #1a0a0a;
+  --text-mid: #4a2020;
+  --font-display: 'Cinzel Decorative', serif;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Cormorant Garamond', serif;
+  --transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--maroon-deep); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ===========================
+   UTILITY
+=========================== */
+.gold-text {
+  background: linear-gradient(135deg, #F5D06A, #D4A012, #B8860B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.section-divider {
+  display: flex; align-items: center; gap: 16px; margin: 0 auto 48px;
+  max-width: 400px;
+}
+.section-divider-line { flex:1; height:1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+.section-divider-dot { width:8px; height:8px; border-radius:50%; background:var(--gold); box-shadow:0 0 10px var(--gold); }
+.ethnic-pattern-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23D4A012' stroke-width='0.6' opacity='0.08'%3E%3Ccircle cx='30' cy='30' r='14'/%3E%3Ccircle cx='30' cy='30' r='7'/%3E%3Cpath d='M30 16 L33 23 L30 22 L27 23Z'/%3E%3Cpath d='M30 44 L33 37 L30 38 L27 37Z'/%3E%3Cpath d='M16 30 L23 33 L22 30 L23 27Z'/%3E%3Cpath d='M44 30 L37 33 L38 30 L37 27Z'/%3E%3Crect x='27' y='27' width='6' height='6' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar-custom {
+  background: rgba(26, 10, 10, 0.97) !important;
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(212,160,18,0.25);
+  padding: 12px 0;
+  transition: var(--transition);
+  z-index: 1000;
+}
+.navbar-custom.scrolled {
+  padding: 8px 0;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.4);
+}
+.navbar-brand-wrap {
+  display: flex; align-items: center; gap: 10px;
+}
+.navbar-logo-icon {
+  width: 38px; height: 38px;
+  border: 1.5px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+.navbar-brand-text {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #F5D06A, #D4A012);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+.navbar-brand-sub {
+  font-family: var(--font-body);
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: rgba(245,208,106,0.6);
+  text-transform: uppercase;
+  display: block;
+}
+.navbar-nav .nav-link {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(255,243,196,0.8) !important;
+  letter-spacing: 0.5px;
+  padding: 8px 16px !important;
+  position: relative;
+  transition: var(--transition);
+}
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: 50%; right: 50%;
+  height: 1px;
+  background: var(--gold);
+  transition: var(--transition);
+}
+.navbar-nav .nav-link:hover { color: var(--gold-light) !important; }
+.navbar-nav .nav-link:hover::after { left: 16px; right: 16px; }
+.btn-navbar {
+  background: linear-gradient(135deg, var(--gold), #8B5E0A);
+  border: none;
+  color: #1a0a0a !important;
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 8px 20px;
+  border-radius: 2px;
+  transition: var(--transition);
+}
+.btn-navbar:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(212,160,18,0.4); }
+.navbar-toggler {
+  border: 1px solid rgba(212,160,18,0.4) !important;
+  padding: 6px 10px;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28212%2C 160%2C 18%2C 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(123,26,46,0.5) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 70%, rgba(212,160,18,0.1) 0%, transparent 50%),
+    linear-gradient(160deg, #0D0208 0%, #1E0510 30%, #2A0A1A 60%, #1a0a08 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex; align-items: center;
+  padding: 100px 0 60px;
+}
+.hero-pattern {
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23D4A012' stroke-width='0.5' opacity='0.07'%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3Ccircle cx='40' cy='40' r='10'/%3E%3Cpath d='M40 22L44 32L40 30L36 32Z'/%3E%3Cpath d='M40 58L44 48L40 50L36 48Z'/%3E%3Cpath d='M22 40L32 44L30 40L32 36Z'/%3E%3Cpath d='M58 40L48 44L50 40L48 36Z'/%3E%3Crect x='36' y='36' width='8' height='8' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='2' fill='%23D4A012'/%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+.hero-border-top {
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid rgba(212,160,18,0.35);
+  border-radius: 30px;
+  padding: 6px 18px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(245,208,106,0.8);
+  margin-bottom: 24px;
+  animation: fadeUp 0.8s ease both;
+}
+.hero-badge span { color: var(--gold); }
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 6vw, 68px);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--cream);
+  margin-bottom: 8px;
+  animation: fadeUp 0.9s ease 0.1s both;
+}
+.hero-title .line2 {
+  display: block;
+  background: linear-gradient(135deg, #F5D06A, #D4A012, #B8860B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-subtitle {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: clamp(16px, 2.5vw, 22px);
+  color: rgba(253,246,227,0.75);
+  margin-bottom: 32px;
+  line-height: 1.6;
+  animation: fadeUp 1s ease 0.2s both;
+}
+.hero-cta-group {
+  display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 48px;
+  animation: fadeUp 1s ease 0.3s both;
+}
+.btn-gold {
+  background: linear-gradient(135deg, #D4A012 0%, #8B5E0A 50%, #D4A012 100%);
+  background-size: 200% 200%;
+  border: none;
+  color: #1a0a0a;
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 14px 36px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(212,160,18,0.4);
+  text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-gold::before {
+  content:''; position:absolute; top:0; left:-100%; width:50%; height:100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+  animation: sweep 2.5s ease-in-out infinite;
+}
+.btn-gold:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(212,160,18,0.5); color: #1a0a0a; }
+.btn-outline-gold {
+  background: transparent;
+  border: 1.5px solid rgba(212,160,18,0.6);
+  color: var(--gold-light);
+  font-family: var(--font-body);
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  padding: 13px 30px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-outline-gold:hover { background: rgba(212,160,18,0.1); border-color: var(--gold); color: var(--gold-light); }
+.hero-stats {
+  display: flex; flex-wrap: wrap; gap: 32px;
+  animation: fadeUp 1s ease 0.4s both;
+}
+.hero-stat { text-align: left; }
+.hero-stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(22px,4vw,36px);
+  color: var(--gold-light);
+  line-height: 1;
+  display: block;
+}
+.hero-stat-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(245,208,106,0.55);
+}
+.hero-visual {
+  position: relative; display: flex; justify-content: center; align-items: center;
+  animation: fadeUp 1s ease 0.2s both;
+}
+.hero-frame {
+  position: relative;
+  width: 100%; max-width: 480px;
+}
+.hero-frame-border {
+  position: absolute; inset: -12px;
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 4px;
+}
+.hero-card-main {
+  background: linear-gradient(145deg, #2A0A1A, #1A0510);
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 4px;
+  padding: 32px 28px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-card-main::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--maroon), var(--gold), var(--maroon));
+}
+.couple-svg-hero { width: 100%; height: auto; display: block; }
+.float-badge {
+  position: absolute;
+  background: linear-gradient(135deg, rgba(212,160,18,0.95), rgba(139,94,10,0.95));
+  border-radius: 3px;
+  padding: 8px 14px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #1a0a0a;
+  font-weight: 600;
+  box-shadow: 0 4px 20px rgba(212,160,18,0.4);
+  animation: floatBadge 3s ease-in-out infinite;
+}
+.float-badge-1 { top: 20px; right: -10px; animation-delay: 0s; }
+.float-badge-2 { bottom: 40px; left: -15px; animation-delay: 1.5s; font-size: 11px; }
+.hero-hearts { position: absolute; inset: 0; pointer-events: none; }
+.hrt {
+  position: absolute; font-size: 16px;
+  animation: floatHeart 4s ease-in-out infinite;
+  opacity: 0.7;
+}
+.hrt-1 { top:8%; left:5%; animation-delay:0s; font-size:12px; }
+.hrt-2 { top:15%; right:8%; animation-delay:1.2s; font-size:10px; }
+.hrt-3 { top:40%; left:2%; animation-delay:2.4s; font-size:14px; }
+.hrt-4 { bottom:20%; right:5%; animation-delay:0.8s; font-size:8px; }
+
+/* ===========================
+   SEARCH / QUICK FIND SECTION
+=========================== */
+.search-section {
+  background: var(--warm-white);
+  border-top: 1px solid rgba(212,160,18,0.15);
+  border-bottom: 1px solid rgba(212,160,18,0.15);
+  padding: 36px 0;
+  position: relative;
+}
+.search-card {
+  background: white;
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 4px;
+  padding: 28px 32px;
+  box-shadow: 0 4px 40px rgba(123,26,46,0.08);
+}
+.search-card h5 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  color: var(--maroon-deep);
+  margin-bottom: 20px;
+}
+.search-card h5 span { color: var(--gold); font-style: italic; }
+.form-label-custom {
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.form-control-custom, .form-select-custom {
+  border: 1px solid rgba(123,26,46,0.2);
+  border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--text-dark);
+  padding: 10px 14px;
+  transition: var(--transition);
+  background: var(--warm-white);
+}
+.form-control-custom:focus, .form-select-custom:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(212,160,18,0.1);
+  background: white;
+}
+
+/* ===========================
+   HOW IT WORKS
+=========================== */
+.section-hiw {
+  padding: 90px 0;
+  background: var(--cream);
+  position: relative;
+}
+.section-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+  display: block;
+}
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(24px,4vw,42px);
+  font-weight: 700;
+  color: var(--maroon-deep);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.section-para {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 18px;
+  color: rgba(74,14,26,0.65);
+  margin-bottom: 0;
+}
+.step-card {
+  background: white;
+  border: 1px solid rgba(212,160,18,0.15);
+  border-radius: 4px;
+  padding: 36px 28px;
+  text-align: center;
+  height: 100%;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.step-card::before {
+  content: '';
+  position: absolute; top:0; left:0; right:0; height: 3px;
+  background: linear-gradient(90deg, var(--maroon), var(--gold));
+  transform: scaleX(0); transform-origin: left;
+  transition: var(--transition);
+}
+.step-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(123,26,46,0.12); }
+.step-card:hover::before { transform: scaleX(1); }
+.step-num {
+  width: 56px; height: 56px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--gold);
+  margin: 0 auto 20px;
+  position: relative;
+}
+.step-num::after {
+  content: '';
+  position: absolute; inset: -6px;
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 50%;
+}
+.step-icon { font-size: 28px; margin-bottom: 14px; display: block; }
+.step-title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin-bottom: 10px;
+}
+.step-desc {
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: rgba(74,14,26,0.7);
+  line-height: 1.6;
+}
+
+/* ===========================
+   PROFILES SECTION
+=========================== */
+.section-profiles {
+  padding: 90px 0;
+  background: linear-gradient(160deg, #2A0A1A 0%, #1A0510 50%, #0D0208 100%);
+  position: relative;
+  overflow: hidden;
+}
+.section-profiles::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23D4A012' stroke-width='0.4' opacity='0.07'%3E%3Ccircle cx='30' cy='30' r='12'/%3E%3Crect x='25' y='25' width='10' height='10' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+.profile-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 4px;
+  padding: 24px 20px;
+  transition: var(--transition);
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.profile-card:hover {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(212,160,18,0.5);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(212,160,18,0.1);
+}
+.profile-avatar {
+  width: 100px; height: 100px;
+  border-radius: 50%;
+  border: 2.5px solid var(--gold);
+  margin: 0 auto 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 44px;
+  background: linear-gradient(135deg, #2A0A1A, #4A0E1A);
+  position: relative;
+  overflow: hidden;
+}
+.profile-verified {
+  position: absolute; bottom: 4px; right: 4px;
+  background: var(--gold);
+  color: #1a0a0a;
+  border-radius: 50%;
+  width: 22px; height: 22px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+}
+.profile-name {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: 4px;
+  text-align: center;
+}
+.profile-details {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: rgba(245,208,106,0.65);
+  text-align: center;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+}
+.profile-tag {
+  display: inline-block;
+  background: rgba(212,160,18,0.1);
+  border: 1px solid rgba(212,160,18,0.25);
+  border-radius: 30px;
+  padding: 3px 12px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(245,208,106,0.7);
+  margin: 2px;
+}
+.profile-connect-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(212,160,18,0.3);
+  color: var(--gold-light);
+  font-family: var(--font-body);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 9px;
+  border-radius: 2px;
+  margin-top: 16px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.profile-connect-btn:hover {
+  background: rgba(212,160,18,0.15);
+  border-color: var(--gold);
+}
+.profile-new-badge {
+  position: absolute; top: 12px; right: 12px;
+  background: var(--maroon);
+  color: var(--gold-light);
+  font-family: var(--font-body);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 2px;
+}
+
+/* ===========================
+   FEATURES / WHY US
+=========================== */
+.section-features {
+  padding: 90px 0;
+  background: var(--warm-white);
+}
+.feature-item-card {
+  display: flex; gap: 20px; align-items: flex-start;
+  padding: 24px;
+  border-radius: 4px;
+  transition: var(--transition);
+  border: 1px solid transparent;
+}
+.feature-item-card:hover {
+  background: white;
+  border-color: rgba(212,160,18,0.15);
+  box-shadow: 0 4px 20px rgba(123,26,46,0.06);
+}
+.feature-icon-box {
+  width: 52px; height: 52px; flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(123,26,46,0.1), rgba(212,160,18,0.08));
+  border: 1px solid rgba(212,160,18,0.25);
+  border-radius: 3px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+}
+.feature-title {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin-bottom: 6px;
+}
+.feature-desc {
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: rgba(74,14,26,0.65);
+  line-height: 1.6;
+}
+.feature-illustration {
+  position: relative;
+  background: linear-gradient(145deg, #2A0A1A, #1A0510);
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 4px;
+  padding: 40px 30px;
+  text-align: center;
+  overflow: hidden;
+}
+.feature-illustration::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23D4A012' stroke-width='0.4' opacity='0.07'%3E%3Ccircle cx='30' cy='30' r='12'/%3E%3C/g%3E%3C/svg%3E");
+}
+.feat-stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(28px,5vw,52px);
+  color: var(--gold-light);
+  display: block;
+  line-height: 1.1;
+  filter: drop-shadow(0 0 20px rgba(212,160,18,0.3));
+}
+.feat-stat-label {
+  font-family: var(--font-body);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(245,208,106,0.55);
+  margin-bottom: 28px;
+  display: block;
+}
+
+/* ===========================
+   TESTIMONIALS
+=========================== */
+.section-testimonials {
+  padding: 90px 0;
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.testimonial-card {
+  background: white;
+  border: 1px solid rgba(212,160,18,0.15);
+  border-radius: 4px;
+  padding: 32px 28px;
+  height: 100%;
+  position: relative;
+  transition: var(--transition);
+}
+.testimonial-card::before {
+  content: '"';
+  position: absolute; top: 16px; left: 24px;
+  font-family: var(--font-heading);
+  font-size: 80px;
+  color: rgba(212,160,18,0.1);
+  line-height: 1;
+}
+.testimonial-card:hover {
+  box-shadow: 0 8px 30px rgba(123,26,46,0.08);
+  border-color: rgba(212,160,18,0.3);
+}
+.testimonial-stars { color: var(--gold); font-size: 14px; margin-bottom: 16px; }
+.testimonial-text {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 16px;
+  color: rgba(74,14,26,0.75);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+.testimonial-author {
+  display: flex; align-items: center; gap: 14px;
+}
+.testimonial-avatar {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  background: linear-gradient(135deg, #FFF3C4, #F5D06A);
+  flex-shrink: 0;
+}
+.testimonial-name {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin-bottom: 2px;
+}
+.testimonial-location {
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* ===========================
+   REGISTER SECTION
+=========================== */
+.section-register {
+  padding: 90px 0;
+  background: linear-gradient(160deg, #0D0208, #1E0510, #2A0A1A);
+  position: relative;
+  overflow: hidden;
+}
+.section-register::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23D4A012' stroke-width='0.5' opacity='0.06'%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3Crect x='34' y='34' width='12' height='12' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+.register-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 4px;
+  padding: 48px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.register-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--maroon), var(--gold), var(--maroon));
+}
+.register-title {
+  font-family: var(--font-display);
+  font-size: clamp(20px,3.5vw,34px);
+  color: var(--cream);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.register-sub {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 17px;
+  color: rgba(245,208,106,0.65);
+  margin-bottom: 32px;
+}
+.input-custom {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(212,160,18,0.2);
+  border-radius: 2px;
+  padding: 13px 16px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--cream);
+  width: 100%;
+  transition: var(--transition);
+}
+.input-custom::placeholder { color: rgba(245,208,106,0.3); }
+.input-custom:focus {
+  outline: none;
+  border-color: rgba(212,160,18,0.6);
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 0 0 3px rgba(212,160,18,0.08);
+}
+.input-custom option { background: #2A0A1A; color: var(--cream); }
+.form-label-light {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(245,208,106,0.55);
+  margin-bottom: 8px;
+  display: block;
+}
+.radio-group { display: flex; gap: 16px; flex-wrap: wrap; }
+.radio-option {
+  display: flex; align-items: center; gap: 8px;
+  cursor: pointer;
+}
+.radio-option input[type="radio"] { accent-color: var(--gold); width: 16px; height: 16px; }
+.radio-option span {
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: rgba(253,246,227,0.75);
+}
+
+/* ===========================
+   COMMUNITY / COLLABS
+=========================== */
+.section-collabs {
+  padding: 70px 0;
+  background: var(--warm-white);
+}
+.collab-card {
+  background: white;
+  border: 1px solid rgba(212,160,18,0.15);
+  border-radius: 4px;
+  padding: 28px 24px;
+  text-align: center;
+  transition: var(--transition);
+}
+.collab-card:hover {
+  box-shadow: 0 8px 30px rgba(123,26,46,0.1);
+  border-color: rgba(212,160,18,0.3);
+  transform: translateY(-4px);
+}
+.collab-icon { font-size: 36px; margin-bottom: 14px; display: block; }
+.collab-title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin-bottom: 8px;
+}
+.collab-desc {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: rgba(74,14,26,0.65);
+  line-height: 1.6;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+  background: #0D0208;
+  border-top: 1px solid rgba(212,160,18,0.15);
+  padding: 60px 0 0;
+  position: relative;
+}
+.footer-brand-name {
+  font-family: var(--font-display);
+  font-size: 24px;
+  background: linear-gradient(135deg, #F5D06A, #D4A012);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 6px;
+}
+.footer-brand-tagline {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 14px;
+  color: rgba(245,208,106,0.5);
+  margin-bottom: 20px;
+}
+.footer-desc {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: rgba(253,246,227,0.45);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+.footer-social-links { display: flex; gap: 10px; }
+.footer-social {
+  width: 36px; height: 36px;
+  border: 1px solid rgba(212,160,18,0.25);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(245,208,106,0.6);
+  font-size: 14px;
+  transition: var(--transition);
+  text-decoration: none;
+}
+.footer-social:hover {
+  background: rgba(212,160,18,0.1);
+  border-color: var(--gold);
+  color: var(--gold-light);
+  transform: translateY(-2px);
+}
+.footer-heading {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(212,160,18,0.15);
+  letter-spacing: 0.5px;
+}
+.footer-link {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: rgba(253,246,227,0.5);
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: var(--transition);
+}
+.footer-link:hover { color: var(--gold-light); padding-left: 6px; }
+.footer-contact-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin-bottom: 14px;
+}
+.footer-contact-item i {
+  color: var(--gold);
+  font-size: 14px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.footer-contact-text {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: rgba(253,246,227,0.55);
+  line-height: 1.5;
+}
+.footer-bottom {
+  margin-top: 48px;
+  border-top: 1px solid rgba(212,160,18,0.1);
+  padding: 20px 0;
+  text-align: center;
+}
+.footer-bottom-text {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: rgba(253,246,227,0.3);
+}
+.footer-bottom-text span { color: var(--gold); }
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes floatHeart {
+  0%,100% { transform: translateY(0) scale(1); opacity: 0.6; }
+  50% { transform: translateY(-12px) scale(1.15); opacity: 1; }
+}
+@keyframes floatBadge {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes sweep {
+  0% { left: -100%; }
+  60%,100% { left: 150%; }
+}
+@keyframes shimmer {
+  0%,100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes pulse-gold {
+  0%,100% { box-shadow: 0 0 0 0 rgba(212,160,18,0.3); }
+  50% { box-shadow: 0 0 0 10px rgba(212,160,18,0); }
+}
+.fade-in-up {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in-up.visible { opacity: 1; transform: translateY(0); }
+
+/* ===========================
+   BACK TO TOP
+=========================== */
+#backToTop {
+  position: fixed; bottom: 28px; right: 28px;
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, var(--gold), #8B5E0A);
+  border: none; border-radius: 2px;
+  color: #1a0a0a;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 999;
+  opacity: 0; pointer-events: none;
+  transition: var(--transition);
+  box-shadow: 0 4px 20px rgba(212,160,18,0.4);
+}
+#backToTop.show { opacity: 1; pointer-events: all; }
+#backToTop:hover { transform: translateY(-3px); }
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 991.98px) {
+  .hero { padding: 90px 0 50px; text-align: center; }
+  .hero-stats { justify-content: center; }
+  .hero-cta-group { justify-content: center; }
+  .hero-visual { margin-top: 40px; }
+  .float-badge-1 { right: 0; }
+  .float-badge-2 { left: 0; }
+}
+@media (max-width: 767.98px) {
+  .section-hiw, .section-profiles, .section-features, .section-testimonials,
+  .section-register, .section-collabs { padding: 60px 0; }
+  .register-card { padding: 32px 20px; }
+  .hero-stat { text-align: center; }
+  .radio-group { gap: 12px; }
+  .footer { padding: 48px 0 0; }
+}
+@media (max-width: 575.98px) {
+  .step-card { padding: 28px 20px; }
+  .hero-badge { font-size: 10px; letter-spacing: 2px; }
+  .hero-stats { gap: 20px; }
+  .profile-card { padding: 20px 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ======================== NAVBAR ======================== -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand text-decoration-none" href="#">
+      <div class="navbar-brand-wrap">
+        <div class="navbar-logo-icon">✿</div>
+        <div>
+          <div class="navbar-brand-text">Banjara Shaadi</div>
+          <span class="navbar-brand-sub">Matrimonial & Matchmaking</span>
+        </div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#profiles">Browse Profiles</a></li>
+        <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Why Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Success Stories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#register" class="btn btn-navbar">✦ Register Free</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ======================== HERO ======================== -->
+<section class="hero" id="home">
+  <div class="hero-pattern"></div>
+  <div class="hero-border-top"></div>
+  <div class="hero-hearts">
+    <div class="hrt hrt-1">❤️</div>
+    <div class="hrt hrt-2">💛</div>
+    <div class="hrt hrt-3">💍</div>
+    <div class="hrt hrt-4">✨</div>
+  </div>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 col-xl-5">
+        <div class="hero-badge">
+          <span>✦</span> Trusted Community Matchmaking <span>✦</span>
+        </div>
+        <h1 class="hero-title">
+          Find Your<br>
+          <span class="line2">Perfect Life</span><br>
+          Partner
+        </h1>
+        <p class="hero-subtitle">
+          Where tradition meets modern love — connecting Banjara hearts across the world with trust, dignity, and joy.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#register" class="btn-gold">✦ Join Today — It's Free</a>
+          <a href="#profiles" class="btn-outline-gold"><i class="fa fa-search me-2"></i> Browse Profiles</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="12000">0</span>
+            <span class="hero-stat-label">Registered Members</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="3400">0</span>
+            <span class="hero-stat-label">Successful Matches</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="98">0</span>
+            <span class="hero-stat-label">% Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 col-xl-7 mt-5 mt-lg-0">
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <div class="hero-frame-border"></div>
+            <div class="hero-card-main">
+              <!-- SVG Couple Illustration -->
+              <svg class="couple-svg-hero" viewBox="0 0 480 280" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="hfaceM" cx="50%" cy="40%" r="50%">
+                    <stop offset="0%" stop-color="#F5C9A0"/><stop offset="100%" stop-color="#D4956A"/>
+                  </radialGradient>
+                  <radialGradient id="hfaceF" cx="50%" cy="40%" r="50%">
+                    <stop offset="0%" stop-color="#F8D4B0"/><stop offset="100%" stop-color="#E0A878"/>
+                  </radialGradient>
+                  <linearGradient id="hsherwani" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1A2A6E"/><stop offset="100%" stop-color="#0D1A3A"/>
+                  </linearGradient>
+                  <linearGradient id="hlehenga" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#A8122A"/><stop offset="100%" stop-color="#5C0D1C"/>
+                  </linearGradient>
+                  <radialGradient id="hglow" cx="50%" cy="70%" r="50%">
+                    <stop offset="0%" stop-color="#D4A012" stop-opacity="0.15"/>
+                    <stop offset="100%" stop-color="transparent"/>
+                  </radialGradient>
+                  <filter id="glow2"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                </defs>
+                <!-- Background glow -->
+                <ellipse cx="240" cy="240" rx="180" ry="80" fill="url(#hglow)"/>
+                <!-- Decorative arch -->
+                <path d="M100 20 Q240 -10 380 20 L380 50 Q240 25 100 50 Z" fill="rgba(212,160,18,0.05)" stroke="rgba(212,160,18,0.15)" stroke-width="1"/>
+                <!-- Floral motifs top -->
+                <text x="90" y="45" font-size="20" opacity="0.6">🌸</text>
+                <text x="360" y="45" font-size="20" opacity="0.6">🌸</text>
+                <text x="225" y="30" font-size="16" opacity="0.5">✨</text>
+
+                <!-- GROOM -->
+                <!-- Body -->
+                <rect x="278" y="115" width="72" height="145" rx="10" fill="url(#hsherwani)"/>
+                <line x1="278" y1="115" x2="278" y2="260" stroke="#D4A012" stroke-width="2"/>
+                <line x1="350" y1="115" x2="350" y2="260" stroke="#D4A012" stroke-width="2"/>
+                <path d="M295 115 L314 133 L333 115" fill="none" stroke="#D4A012" stroke-width="1.5"/>
+                <circle cx="314" cy="155" r="6" fill="none" stroke="#D4A012" stroke-width="1.2"/>
+                <circle cx="314" cy="155" r="2.5" fill="#D4A012"/>
+                <path d="M298 175 Q314 170 330 175" stroke="#D4A012" stroke-width="1" fill="none"/>
+                <path d="M298 195 Q314 190 330 195" stroke="#D4A012" stroke-width="0.8" fill="none"/>
+                <!-- Arms -->
+                <rect x="257" y="118" width="23" height="75" rx="11" fill="url(#hsherwani)"/>
+                <rect x="348" y="118" width="23" height="75" rx="11" fill="url(#hsherwani)"/>
+                <ellipse cx="268" cy="195" rx="12" ry="14" fill="url(#hfaceM)"/>
+                <ellipse cx="360" cy="195" rx="12" ry="14" fill="url(#hfaceM)"/>
+                <!-- Neck -->
+                <rect x="305" y="96" width="18" height="22" rx="7" fill="url(#hfaceM)"/>
+                <!-- Head -->
+                <ellipse cx="314" cy="76" rx="28" ry="30" fill="url(#hfaceM)" filter="url(#glow2)"/>
+                <!-- Turban -->
+                <path d="M286 62 Q314 44 342 62 L344 72 Q314 66 284 72 Z" fill="#A8122A"/>
+                <path d="M284 70 Q314 64 344 70" stroke="#D4A012" stroke-width="2" fill="none"/>
+                <circle cx="314" cy="52" r="6" fill="#D4A012"/>
+                <circle cx="314" cy="52" r="3" fill="#FFF3C4"/>
+                <!-- Face -->
+                <ellipse cx="306" cy="74" rx="4" ry="4.5" fill="#1a0a08" opacity="0.85"/>
+                <ellipse cx="322" cy="74" rx="4" ry="4.5" fill="#1a0a08" opacity="0.85"/>
+                <path d="M306 86 Q314 93 322 86" stroke="#C47A55" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M307 81 Q314 85 321 81" stroke="#1a0a08" stroke-width="1.8" fill="none"/>
+                <circle cx="284" cy="76" r="4" fill="#D4A012"/>
+                <circle cx="344" cy="76" r="4" fill="#D4A012"/>
+
+                <!-- BRIDE -->
+                <!-- Lehenga -->
+                <path d="M150 118 Q122 132 108 260 L220 260 Q206 132 178 118 Z" fill="url(#hlehenga)"/>
+                <path d="M108 260 L220 260" stroke="#D4A012" stroke-width="2.5"/>
+                <path d="M115 230 Q164 240 213 230" stroke="#D4A012" stroke-width="1.2" fill="none"/>
+                <path d="M118 200 Q164 208 210 200" stroke="#F5D06A" stroke-width="0.8" fill="none" opacity="0.6"/>
+                <circle cx="130" cy="175" r="6" fill="none" stroke="#D4A012" stroke-width="1" opacity="0.7"/>
+                <circle cx="164" cy="192" r="5" fill="none" stroke="#F5D06A" stroke-width="0.8" opacity="0.7"/>
+                <circle cx="198" cy="175" r="6" fill="none" stroke="#D4A012" stroke-width="1" opacity="0.7"/>
+                <!-- Blouse -->
+                <rect x="148" y="92" width="62" height="30" rx="8" fill="#7B1A2E"/>
+                <path d="M148 92 Q179 84 210 92" stroke="#D4A012" stroke-width="1.5" fill="none"/>
+                <!-- Dupatta -->
+                <path d="M118 75 Q135 88 148 92 L143 92 Q125 78 110 68 Z" fill="#C0132A" opacity="0.8"/>
+                <path d="M228 72 Q218 85 210 92 L215 92 Q224 82 234 70 Z" fill="#C0132A" opacity="0.8"/>
+                <!-- Arms -->
+                <rect x="127" y="95" width="22" height="68" rx="11" fill="url(#hfaceF)"/>
+                <rect x="209" y="95" width="22" height="68" rx="11" fill="url(#hfaceF)"/>
+                <ellipse cx="138" cy="165" rx="12" ry="14" fill="url(#hfaceF)"/>
+                <ellipse cx="220" cy="165" rx="12" ry="14" fill="url(#hfaceF)"/>
+                <!-- Bangles -->
+                <ellipse cx="138" cy="148" rx="13" ry="5" fill="none" stroke="#D4A012" stroke-width="2.5"/>
+                <ellipse cx="138" cy="140" rx="13" ry="5" fill="none" stroke="#A8122A" stroke-width="2"/>
+                <ellipse cx="220" cy="148" rx="13" ry="5" fill="none" stroke="#D4A012" stroke-width="2.5"/>
+                <!-- Necklace -->
+                <path d="M155 120 Q179 134 203 120" stroke="#D4A012" stroke-width="2" fill="none"/>
+                <circle cx="179" cy="128" r="6" fill="#D4A012"/>
+                <circle cx="179" cy="128" r="3" fill="#FFF3C4"/>
+                <!-- Neck -->
+                <rect x="168" y="78" width="22" height="18" rx="8" fill="url(#hfaceF)"/>
+                <!-- Head -->
+                <ellipse cx="179" cy="58" rx="28" ry="32" fill="url(#hfaceF)" filter="url(#glow2)"/>
+                <!-- Hair & Bun -->
+                <path d="M151 44 Q154 22 179 20 Q204 22 207 44" fill="#1a0a08"/>
+                <ellipse cx="179" cy="22" rx="14" ry="10" fill="#1a0a08"/>
+                <!-- Maang tikka -->
+                <line x1="179" y1="20" x2="179" y2="38" stroke="#D4A012" stroke-width="1"/>
+                <circle cx="179" cy="38" r="4" fill="#D4A012"/>
+                <!-- Face -->
+                <ellipse cx="171" cy="56" rx="4" ry="4.5" fill="#1a0a08" opacity="0.85"/>
+                <ellipse cx="187" cy="56" rx="4" ry="4.5" fill="#1a0a08" opacity="0.85"/>
+                <circle cx="179" cy="44" r="3" fill="#A8122A"/>
+                <path d="M172 70 Q179 76 186 70 Q183 74 179 75 Q175 74 172 70Z" fill="#A8122A"/>
+                <!-- Earrings -->
+                <circle cx="150" cy="60" r="4" fill="#D4A012"/>
+                <line x1="150" y1="64" x2="150" y2="75" stroke="#D4A012" stroke-width="1.2"/>
+                <circle cx="150" cy="77" r="4" fill="#D4A012"/>
+                <circle cx="208" cy="60" r="4" fill="#D4A012"/>
+                <line x1="208" y1="64" x2="208" y2="75" stroke="#D4A012" stroke-width="1.2"/>
+                <circle cx="208" cy="77" r="4" fill="#D4A012"/>
+                <!-- Nose ring -->
+                <circle cx="186" cy="64" r="3" fill="none" stroke="#D4A012" stroke-width="1.2"/>
+
+                <!-- CENTER: Joined Hands -->
+                <path d="M257 195 Q240 185 220 182" stroke="#D4956A" stroke-width="12" stroke-linecap="round" fill="none"/>
+                <!-- Heart above -->
+                <text x="228" y="172" text-anchor="middle" font-size="18" fill="#D4A012" opacity="0.9">💞</text>
+
+                <!-- Decorative bottom floral -->
+                <text x="75" y="265" font-size="18" opacity="0.4">🌺</text>
+                <text x="380" y="265" font-size="18" opacity="0.4">🌺</text>
+                <path d="M50 270 Q240 255 430 270" stroke="rgba(212,160,18,0.2)" stroke-width="1" fill="none"/>
+              </svg>
+            </div>
+            <!-- Floating badges -->
+            <div class="float-badge float-badge-1">💍 Verified Profiles</div>
+            <div class="float-badge float-badge-2">❤️ 3400+ Marriages</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== QUICK SEARCH ======================== -->
+<section class="search-section" id="search">
+  <div class="container">
+    <div class="search-card">
+      <h5>Search <span>Your Match</span></h5>
+      <div class="row g-3 align-items-end">
+        <div class="col-md-3 col-6">
+          <label class="form-label-custom">Looking for</label>
+          <select class="form-control form-select-custom w-100">
+            <option>Bride</option>
+            <option>Groom</option>
+          </select>
+        </div>
+        <div class="col-md-3 col-6">
+          <label class="form-label-custom">Age Range</label>
+          <select class="form-control form-select-custom w-100">
+            <option>18 – 25 yrs</option>
+            <option>26 – 30 yrs</option>
+            <option>31 – 35 yrs</option>
+            <option>36 – 40 yrs</option>
+            <option>40+ yrs</option>
+          </select>
+        </div>
+        <div class="col-md-3 col-6">
+          <label class="form-label-custom">Location</label>
+          <select class="form-control form-select-custom w-100">
+            <option>Any Location</option>
+            <option>Rajasthan</option>
+            <option>Gujarat</option>
+            <option>Maharashtra</option>
+            <option>Madhya Pradesh</option>
+            <option>Karnataka</option>
+            <option>Abroad (NRI)</option>
+          </select>
+        </div>
+        <div class="col-md-3 col-6">
+          <button class="btn-gold w-100" style="border-radius:2px; justify-content:center;">
+            <i class="fa fa-search me-2"></i> Search Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== HOW IT WORKS ======================== -->
+<section class="section-hiw" id="how-it-works">
+  <div class="container">
+    <div class="text-center mb-3">
+      <span class="section-label">Simple & Easy</span>
+      <h2 class="section-heading">How It <span class="gold-text">Works</span></h2>
+      <p class="section-para">Four simple steps to finding your forever partner</p>
+    </div>
+    <div class="section-divider"><div class="section-divider-line"></div><div class="section-divider-dot"></div><div class="section-divider-line"></div></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 fade-in-up">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <span class="step-icon">📝</span>
+          <div class="step-title">Create Profile</div>
+          <p class="step-desc">Sign up for free and create your detailed matrimonial profile with photos, preferences, and personal details.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 fade-in-up" style="transition-delay:0.1s">
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <span class="step-icon">🔍</span>
+          <div class="step-title">Browse Matches</div>
+          <p class="step-desc">Explore thousands of verified Banjara profiles filtered by age, location, education, and lifestyle preferences.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 fade-in-up" style="transition-delay:0.2s">
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <span class="step-icon">💬</span>
+          <div class="step-title">Connect & Chat</div>
+          <p class="step-desc">Send interest, exchange messages, and connect directly. Our platform keeps your conversation safe and private.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 fade-in-up" style="transition-delay:0.3s">
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <span class="step-icon">💍</span>
+          <div class="step-title">Get Married</div>
+          <p class="step-desc">Meet families, finalize the match, and celebrate a beautiful Banjara wedding with your perfect life partner!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== PROFILES ======================== -->
+<section class="section-profiles" id="profiles">
+  <div class="container">
+    <div class="text-center mb-3">
+      <span class="section-label" style="color:var(--gold-light)">Verified Members</span>
+      <h2 class="section-heading" style="color:var(--cream)">Featured <span class="gold-text">Profiles</span></h2>
+      <p class="section-para" style="color:rgba(245,208,106,0.55)">Genuine, verified members looking for their perfect match</p>
+    </div>
+    <div class="section-divider" style="margin-bottom:48px"><div class="section-divider-line"></div><div class="section-divider-dot"></div><div class="section-divider-line"></div></div>
+    <div class="row g-4">
+      <!-- Profile 1 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up">
+        <div class="profile-card">
+          <div class="profile-new-badge">New</div>
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👩</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Meera Nayak</div>
+          <div class="profile-details">24 yrs • Udaipur, Raj.</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">B.Ed Graduate</span>
+            <span class="profile-tag">Teacher</span>
+            <span class="profile-tag">Hindu</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 2 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.1s">
+        <div class="profile-card">
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👨</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Arjun Rathod</div>
+          <div class="profile-details">28 yrs • Jaipur, Raj.</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">B.Tech Engineer</span>
+            <span class="profile-tag">IT Sector</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 3 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.2s">
+        <div class="profile-card">
+          <div class="profile-new-badge">Featured</div>
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👩</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Kavita Banjara</div>
+          <div class="profile-details">26 yrs • Mumbai, MH</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">MBA Finance</span>
+            <span class="profile-tag">Bank Officer</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 4 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.3s">
+        <div class="profile-card">
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👨</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Vikram Nayak</div>
+          <div class="profile-details">30 yrs • Ahmedabad, GJ</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">Doctor MBBS</span>
+            <span class="profile-tag">Govt Hospital</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 5 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.1s">
+        <div class="profile-card">
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👩</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Sunita Parmar</div>
+          <div class="profile-details">22 yrs • Bhopal, MP</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">BA Honours</span>
+            <span class="profile-tag">Homemaker</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 6 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.2s">
+        <div class="profile-card">
+          <div class="profile-new-badge">NRI</div>
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👨</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Rohit Banjare</div>
+          <div class="profile-details">32 yrs • Dubai, UAE</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">M.Tech</span>
+            <span class="profile-tag">Civil Engineer</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 7 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.3s">
+        <div class="profile-card">
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👩</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Priya Vanjare</div>
+          <div class="profile-details">27 yrs • Nagpur, MH</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">BSc Nursing</span>
+            <span class="profile-tag">Staff Nurse</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+      <!-- Profile 8 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-in-up" style="transition-delay:0.4s">
+        <div class="profile-card">
+          <div class="profile-new-badge">New</div>
+          <div class="position-relative" style="width:100px; margin:0 auto 16px;">
+            <div class="profile-avatar">👨</div>
+            <div class="profile-verified"><i class="fa fa-check" style="font-size:9px"></i></div>
+          </div>
+          <div class="profile-name">Suresh Lambani</div>
+          <div class="profile-details">29 yrs • Bengaluru, KA</div>
+          <div class="text-center mb-2">
+            <span class="profile-tag">BCA Software</span>
+            <span class="profile-tag">Govt Job</span>
+          </div>
+          <div style="font-family:var(--font-body);font-size:12px;text-align:center;color:rgba(245,208,106,0.5);letter-spacing:1px;text-transform:uppercase;margin-top:8px;">
+            <i class="fa fa-star" style="color:var(--gold);font-size:10px"></i> Verified Profile
+          </div>
+          <button class="profile-connect-btn">💛 Send Interest</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="#register" class="btn-outline-gold" style="color:var(--gold-light); font-size:14px;">
+        View All Profiles &nbsp;<i class="fa fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== WHY US ======================== -->
+<section class="section-features" id="features">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="section-label">Why Choose Us</span>
+        <h2 class="section-heading">Trusted by <span class="gold-text">Thousands</span></h2>
+        <p class="section-para mb-5">We're more than a matrimony site — we're a community.</p>
+        <div class="row g-2">
+          <div class="col-12 fade-in-up">
+            <div class="feature-item-card">
+              <div class="feature-icon-box">🛡️</div>
+              <div>
+                <div class="feature-title">100% Verified Profiles</div>
+                <p class="feature-desc">Every profile is manually verified by our team. No fake accounts, no spam — just genuine people looking for love.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 fade-in-up">
+            <div class="feature-item-card">
+              <div class="feature-icon-box">🌐</div>
+              <div>
+                <div class="feature-title">Community Focused</div>
+                <p class="feature-desc">Built exclusively for the Banjara community — understanding your traditions, values, and cultural expectations.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 fade-in-up">
+            <div class="feature-item-card">
+              <div class="feature-icon-box">🔒</div>
+              <div>
+                <div class="feature-title">Safe & Private</div>
+                <p class="feature-desc">Your contact details remain private. Only shared when both parties express mutual interest.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 fade-in-up">
+            <div class="feature-item-card">
+              <div class="feature-icon-box">💸</div>
+              <div>
+                <div class="feature-title">Free to Register</div>
+                <p class="feature-desc">Create your profile for free and explore matches. Premium plans available for enhanced visibility and features.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="feature-illustration ethnic-pattern-bg">
+          <div class="row g-4 text-center position-relative" style="z-index:1">
+            <div class="col-6">
+              <span class="feat-stat-num" data-count="12000">0</span>
+              <span class="feat-stat-label">Members</span>
+              <div style="font-size:32px">👥</div>
+            </div>
+            <div class="col-6">
+              <span class="feat-stat-num" data-count="3400">0</span>
+              <span class="feat-stat-label">Marriages</span>
+              <div style="font-size:32px">💍</div>
+            </div>
+            <div class="col-6">
+              <span class="feat-stat-num" data-count="18">0</span>
+              <span class="feat-stat-label">States Covered</span>
+              <div style="font-size:32px">🗺️</div>
+            </div>
+            <div class="col-6">
+              <span class="feat-stat-num" data-count="98">0</span>
+              <span class="feat-stat-label">% Satisfied</span>
+              <div style="font-size:32px">⭐</div>
+            </div>
+          </div>
+          <div style="border-top:1px solid rgba(212,160,18,0.15); margin-top:28px; padding-top:24px; position:relative;z-index:1">
+            <p style="font-family:var(--font-heading); font-style:italic; color:rgba(245,208,106,0.6); font-size:15px; text-align:center; margin:0">
+              "Love that honours tradition, matches made with trust"
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== TESTIMONIALS ======================== -->
+<section class="section-testimonials" id="testimonials">
+  <div class="container">
+    <div class="text-center mb-3">
+      <span class="section-label">Love Stories</span>
+      <h2 class="section-heading">Happy <span class="gold-text">Couples</span></h2>
+      <p class="section-para">Real stories from our community members</p>
+    </div>
+    <div class="section-divider"><div class="section-divider-line"></div><div class="section-divider-dot"></div><div class="section-divider-line"></div></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 fade-in-up">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">We found each other on Banjara Shaadi and got married within six months. The profiles were genuine and the support team was incredibly helpful throughout our journey.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">💑</div>
+            <div>
+              <div class="testimonial-name">Rekha & Rajesh</div>
+              <div class="testimonial-location">📍 Udaipur, Rajasthan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-in-up" style="transition-delay:0.1s">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">As a working woman, I was worried about finding the right match. Banjara Shaadi made it easy, safe, and respectable. My husband is everything I prayed for!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👰</div>
+            <div>
+              <div class="testimonial-name">Sunita Banjara</div>
+              <div class="testimonial-location">📍 Ahmedabad, Gujarat</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-in-up" style="transition-delay:0.2s">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">My parents were sceptical about online matrimony but Banjara Shaadi's community-first approach and verified profiles convinced them. We are happily married now!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">🤵</div>
+            <div>
+              <div class="testimonial-name">Mahesh Nayak</div>
+              <div class="testimonial-location">📍 Nagpur, Maharashtra</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== COLLABS ======================== -->
+<section class="section-collabs" id="collabs">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Community & Partnerships</span>
+      <h2 class="section-heading">Collabs & <span class="gold-text">Profiles Welcome</span></h2>
+      <p class="section-para">We welcome collaborations from the Banjara community</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-3 fade-in-up">
+        <div class="collab-card">
+          <span class="collab-icon">📸</span>
+          <div class="collab-title">Photographers</div>
+          <p class="collab-desc">Wedding & pre-wedding photographers from the community — list your services here.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3 fade-in-up" style="transition-delay:0.1s">
+        <div class="collab-card">
+          <span class="collab-icon">👗</span>
+          <div class="collab-title">Lehenga & Jewellery</div>
+          <p class="collab-desc">Banjara bridal wear designers and jewellery artisans can showcase their work.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3 fade-in-up" style="transition-delay:0.2s">
+        <div class="collab-card">
+          <span class="collab-icon">🍽️</span>
+          <div class="collab-title">Event Caterers</div>
+          <p class="collab-desc">Traditional Banjara cuisine caterers for weddings, engagements and ceremonies.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3 fade-in-up" style="transition-delay:0.3s">
+        <div class="collab-card">
+          <span class="collab-icon">🎶</span>
+          <div class="collab-title">Music & Dance</div>
+          <p class="collab-desc">Folk music artists and traditional Banjara Ghoomar dance troupes.</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <p style="font-family:var(--font-heading);font-style:italic;font-size:17px;color:rgba(74,14,26,0.65);margin-bottom:16px">
+        Interested in collaboration? Reach out to us!
+      </p>
+      <a href="mailto:orthonayak@gmail.com" class="btn-gold" style="border-radius:2px;">
+        <i class="fa fa-envelope me-2"></i> orthonayak@gmail.com
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== REGISTER ======================== -->
+<section class="section-register" id="register">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-xl-7">
+        <div class="register-card">
+          <div class="text-center mb-4">
+            <span class="section-label" style="color:var(--gold-light)">✦ Free Registration</span>
+            <div class="register-title">Begin Your <span class="gold-text">Love Story</span></div>
+            <p class="register-sub">Join thousands of Banjara singles — create your profile today</p>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label-light">Full Name</label>
+              <input type="text" class="input-custom" placeholder="Your full name"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Mobile Number</label>
+              <input type="tel" class="input-custom" placeholder="+91 XXXXX XXXXX"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Email Address</label>
+              <input type="email" class="input-custom" placeholder="your@email.com"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Date of Birth</label>
+              <input type="date" class="input-custom"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Profile For</label>
+              <select class="input-custom">
+                <option>Self</option>
+                <option>Son</option>
+                <option>Daughter</option>
+                <option>Brother</option>
+                <option>Sister</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Location / City</label>
+              <input type="text" class="input-custom" placeholder="Your city & state"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label-light">Looking For</label>
+              <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="lookingFor" checked/><span>👰 Bride</span></label>
+                <label class="radio-option"><input type="radio" name="lookingFor"/><span>🤵 Groom</span></label>
+                <label class="radio-option"><input type="radio" name="lookingFor"/><span>Either</span></label>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Education</label>
+              <select class="input-custom">
+                <option>Select education</option>
+                <option>Below 10th</option>
+                <option>10th / SSC</option>
+                <option>12th / HSC</option>
+                <option>Graduate</option>
+                <option>Post Graduate</option>
+                <option>PhD / Doctorate</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-light">Occupation</label>
+              <select class="input-custom">
+                <option>Select occupation</option>
+                <option>Government Job</option>
+                <option>Private Job</option>
+                <option>Business</option>
+                <option>Farmer</option>
+                <option>Student</option>
+                <option>Homemaker</option>
+              </select>
+            </div>
+            <div class="col-12 mt-2">
+              <button class="btn-gold w-100" style="border-radius:2px; justify-content:center; padding:16px; font-size:13px;" onclick="alert('Thank you for registering with Banjara Shaadi! We will contact you shortly. 💍')">
+                ✦ Register Now — It's Free ✦
+              </button>
+              <p style="text-align:center;margin-top:12px;font-family:var(--font-body);font-size:12px;color:rgba(245,208,106,0.4);letter-spacing:1px">
+                By registering, you agree to our Terms & Privacy Policy
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== CONTACT ======================== -->
+<section style="padding:70px 0; background:var(--cream);" id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-heading">Contact <span class="gold-text">Us</span></h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 text-center fade-in-up">
+        <div style="width:64px;height:64px;border:1.5px solid rgba(212,160,18,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px;background:var(--warm-white);">✉️</div>
+        <div style="font-family:var(--font-heading);font-size:18px;font-weight:700;color:var(--maroon-deep);margin-bottom:6px;">Email Us</div>
+        <a href="mailto:orthonayak@gmail.com" style="font-family:var(--font-body);font-size:15px;color:var(--maroon);text-decoration:none;">orthonayak@gmail.com</a>
+      </div>
+      <div class="col-md-4 text-center fade-in-up" style="transition-delay:0.1s">
+        <div style="width:64px;height:64px;border:1.5px solid rgba(212,160,18,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px;background:var(--warm-white);">📱</div>
+        <div style="font-family:var(--font-heading);font-size:18px;font-weight:700;color:var(--maroon-deep);margin-bottom:6px;">WhatsApp</div>
+        <a href="https://wa.me/+919618963009" style="font-family:var(--font-body);font-size:15px;color:var(--maroon);text-decoration:none;">Chat with us on WhatsApp</a>
+      </div>
+      <div class="col-md-4 text-center fade-in-up" style="transition-delay:0.2s">
+        <div style="width:64px;height:64px;border:1.5px solid rgba(212,160,18,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px;background:var(--warm-white);">📷</div>
+        <div style="font-family:var(--font-heading);font-size:18px;font-weight:700;color:var(--maroon-deep);margin-bottom:6px;">Instagram</div>
+        <a href="https://www.instagram.com/banjarashaadi?igsh=MWQ4Z3p6eDNxZnk4ZA==" style="font-family:var(--font-body);font-size:15px;color:var(--maroon);text-decoration:none;">@banjarashaadi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand-name">Banjara Shaadi</div>
+        <div class="footer-brand-tagline">Find Your Perfect Life Partner</div>
+        <p class="footer-desc">A dedicated matrimonial platform for the Banjara community — connecting hearts with trust, tradition, and modern matchmaking since 2020.</p>
+        <div class="footer-social-links">
+          <a href="#" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/banjarashaadi?igsh=MWQ4Z3p6eDNxZnk4ZA==" class="footer-social"><i class="fab fa-instagram"></i></a>
+          <a href="https://whatsapp.com/channel/0029Vb7bwFJ60eBZaiIdc90r" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <div class="footer-heading">Quick Links</div>
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#profiles" class="footer-link">Browse Profiles</a>
+        <a href="#register" class="footer-link">Register Free</a>
+        <a href="#how-it-works" class="footer-link">How It Works</a>
+        <a href="#testimonials" class="footer-link">Success Stories</a>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <div class="footer-heading">Community</div>
+        <a href="#collabs" class="footer-link">Collaborations</a>
+        <a href="#features" class="footer-link">Why Choose Us</a>
+        <a href="#contact" class="footer-link">Contact Us</a>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Use</a>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-heading">Contact Us</div>
+        <div class="footer-contact-item">
+          <i class="fa fa-envelope"></i>
+          <div class="footer-contact-text">orthonayak@gmail.com</div>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa fa-globe"></i>
+          <div class="footer-contact-text">www.banjarashaadi.com</div>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa fa-map-marker-alt"></i>
+          <div class="footer-contact-text">Serving communities across Rajasthan, Gujarat, Maharashtra, MP & beyond</div>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <div class="footer-contact-text">Collabs & Profile Inquiries Welcome</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-bottom-text">
+        © 2025 <span>Banjara Shaadi</span>. All rights reserved. Made with ❤️ for the Banjara Community.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to Top">
+  <i class="fa fa-chevron-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// === Navbar scroll effect ===
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('mainNav');
+  if (window.scrollY > 60) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+
+  // Back to top
+  const btn = document.getElementById('backToTop');
+  if (window.scrollY > 400) btn.classList.add('show');
+  else btn.classList.remove('show');
+});
+
+// === Intersection Observer for fade-in-up ===
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+// === Counter animation ===
+function animateCount(el, target, suffix='') {
+  let start = 0;
+  const dur = 2000;
+  const step = target / (dur / 16);
+  const timer = setInterval(() => {
+    start = Math.min(start + step, target);
+    el.textContent = Math.floor(start).toLocaleString() + (suffix ? suffix : '');
+    if (start >= target) clearInterval(timer);
+  }, 16);
+}
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const target = parseInt(e.target.dataset.count);
+      const isPercent = e.target.closest('.feat-stat-num') && target <= 100;
+      animateCount(e.target, target, target <= 100 && e.target.closest('.section-features') ? '%' : (target > 100 ? '+' : ''));
+      counterObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+
+// === Active nav link on scroll ===
+const sections = document.querySelectorAll('section[id], footer[id]');
+const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) current = s.getAttribute('id');
+  });
+  navLinks.forEach(link => {
+    link.style.color = link.getAttribute('href') === '#' + current
+      ? 'rgba(245,208,106,1)' : '';
+  });
+});
+
+// === Smooth collapse navbar on link click (mobile) ===
+document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+  link.addEventListener('click', () => {
+    const navMenu = document.getElementById('navMenu');
+    if (navMenu.classList.contains('show')) {
+      new bootstrap.Collapse(navMenu).hide();
+    }
+  });
+});
+
+function showTime() {
+	document.getElementById('currentTime').innerHTML = new Date().toUTCString();
+}
+showTime();
+setInterval(function () {
+	showTime();
+}, 1000);
+</script>
+</body>
+</html>
